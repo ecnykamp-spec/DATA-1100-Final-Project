@@ -1,0 +1,462 @@
+[
+  {
+    "op": "core/column-removal",
+    "columnName": "listing_title",
+    "description": "Remove column listing_title"
+  },
+  {
+    "op": "core/column-removal",
+    "columnName": "original_title",
+    "description": "Remove column original_title"
+  },
+  {
+    "op": "core/column-removal",
+    "columnName": "title_type",
+    "description": "Remove column title_type"
+  },
+  {
+    "op": "core/column-removal",
+    "columnName": "is_adult",
+    "description": "Remove column is_adult"
+  },
+  {
+    "op": "core/column-removal",
+    "columnName": "plot",
+    "description": "Remove column plot"
+  },
+  {
+    "op": "core/column-removal",
+    "columnName": "poster_url",
+    "description": "Remove column poster_url"
+  },
+  {
+    "op": "core/column-removal",
+    "columnName": "certificate",
+    "description": "Remove column certificate"
+  },
+  {
+    "op": "core/column-removal",
+    "columnName": "certificates_by_country",
+    "description": "Remove column certificates_by_country"
+  },
+  {
+    "op": "core/column-removal",
+    "columnName": "production_status",
+    "description": "Remove column production_status"
+  },
+  {
+    "op": "core/column-removal",
+    "columnName": "release_date_precision",
+    "description": "Remove column release_date_precision"
+  },
+  {
+    "op": "core/column-removal",
+    "columnName": "release_date",
+    "description": "Remove column release_date"
+  },
+  {
+    "op": "core/column-removal",
+    "columnName": "release_date_country",
+    "description": "Remove column release_date_country"
+  },
+  {
+    "op": "core/column-removal",
+    "columnName": "akas",
+    "description": "Remove column akas"
+  },
+  {
+    "op": "core/column-removal",
+    "columnName": "release_dates",
+    "description": "Remove column release_dates"
+  },
+  {
+    "op": "core/column-removal",
+    "columnName": "cast_count",
+    "description": "Remove column cast_count"
+  },
+  {
+    "op": "core/column-removal",
+    "columnName": "language_count",
+    "description": "Remove column language_count"
+  },
+  {
+    "op": "core/column-removal",
+    "columnName": "country_count",
+    "description": "Remove column country_count"
+  },
+  {
+    "op": "core/column-removal",
+    "columnName": "release_weekday",
+    "description": "Remove column release_weekday"
+  },
+  {
+    "op": "core/column-removal",
+    "columnName": "release_month",
+    "description": "Remove column release_month"
+  },
+  {
+    "op": "core/column-removal",
+    "columnName": "release_decade",
+    "description": "Remove column release_decade"
+  },
+  {
+    "op": "core/column-removal",
+    "columnName": "cast_characters",
+    "description": "Remove column cast_characters"
+  },
+  {
+    "op": "core/column-removal",
+    "columnName": "costume_designers",
+    "description": "Remove column costume_designers"
+  },
+  {
+    "op": "core/column-removal",
+    "columnName": "costume_designers_ids",
+    "description": "Remove column costume_designers_ids"
+  },
+  {
+    "op": "core/column-removal",
+    "columnName": "cast_total",
+    "description": "Remove column cast_total"
+  },
+  {
+    "op": "core/column-removal",
+    "columnName": "credits_incomplete",
+    "description": "Remove column credits_incomplete"
+  },
+  {
+    "op": "core/column-removal",
+    "columnName": "scraped_at",
+    "description": "Remove column scraped_at"
+  },
+  {
+    "op": "core/column-removal",
+    "columnName": "release_info_complete",
+    "description": "Remove column release_info_complete"
+  },
+  {
+    "op": "core/column-removal",
+    "columnName": "runtime_seconds",
+    "description": "Remove column runtime_seconds"
+  },
+  {
+    "op": "core/column-removal",
+    "columnName": "metascore",
+    "description": "Remove column metascore"
+  },
+  {
+    "op": "core/column-removal",
+    "columnName": "top_rated_rank",
+    "description": "Remove column top_rated_rank"
+  },
+  {
+    "op": "core/column-removal",
+    "columnName": "keywords",
+    "description": "Remove column keywords"
+  },
+  {
+    "op": "core/column-removal",
+    "columnName": "keywords_total",
+    "description": "Remove column keywords_total"
+  },
+  {
+    "op": "core/column-removal",
+    "columnName": "countries_of_origin",
+    "description": "Remove column countries_of_origin"
+  },
+  {
+    "op": "core/column-removal",
+    "columnName": "languages",
+    "description": "Remove column languages"
+  },
+  {
+    "op": "core/column-removal",
+    "columnName": "production_companies",
+    "description": "Remove column production_companies"
+  },
+  {
+    "op": "core/column-removal",
+    "columnName": "filming_locations",
+    "description": "Remove column filming_locations"
+  },
+  {
+    "op": "core/column-removal",
+    "columnName": "filming_locations_total",
+    "description": "Remove column filming_locations_total"
+  },
+  {
+    "op": "core/column-removal",
+    "columnName": "similar_movie_ids",
+    "description": "Remove column similar_movie_ids"
+  },
+  {
+    "op": "core/column-removal",
+    "columnName": "similar_movie_titles",
+    "description": "Remove column similar_movie_titles"
+  },
+  {
+    "op": "core/column-removal",
+    "columnName": "similar_movies_status",
+    "description": "Remove column similar_movies_status"
+  },
+  {
+    "op": "core/column-reorder",
+    "columnNames": [
+      "File",
+      "imdb_id",
+      "search_year",
+      "listing_rank",
+      "title",
+      "release_year",
+      "imdb_rating",
+      "rating_histogram",
+      "imdb_votes",
+      "user_reviews_count",
+      "critic_reviews_count",
+      "budget_amount",
+      "budget_currency",
+      "opening_weekend_us_canada_amount",
+      "opening_weekend_us_canada_currency",
+      "gross_worldwide_amount",
+      "gross_us_canada_amount",
+      "gross_us_canada_currency",
+      "gross_worldwide_currency",
+      "genres",
+      "interests",
+      "gross_minus_budget",
+      "gross_to_budget_ratio",
+      "gross_comparison_currency"
+    ],
+    "description": "Reorder columns"
+  },
+  {
+    "op": "core/text-transform",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "gross_minus_budget",
+    "expression": "grel:value.toNumber()",
+    "onError": "keep-original",
+    "repeat": false,
+    "repeatCount": 10,
+    "description": "Text transform on cells in column gross_minus_budget using expression grel:value.toNumber()"
+  },
+  {
+    "op": "core/text-transform",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "gross_to_budget_ratio",
+    "expression": "grel:value.toNumber()",
+    "onError": "keep-original",
+    "repeat": false,
+    "repeatCount": 10,
+    "description": "Text transform on cells in column gross_to_budget_ratio using expression grel:value.toNumber()"
+  },
+  {
+    "op": "core/text-transform",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "budget_amount",
+    "expression": "grel:value.toNumber()",
+    "onError": "keep-original",
+    "repeat": false,
+    "repeatCount": 10,
+    "description": "Text transform on cells in column budget_amount using expression grel:value.toNumber()"
+  },
+  {
+    "op": "core/text-transform",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "opening_weekend_us_canada_amount",
+    "expression": "grel:value.toNumber()",
+    "onError": "keep-original",
+    "repeat": false,
+    "repeatCount": 10,
+    "description": "Text transform on cells in column opening_weekend_us_canada_amount using expression grel:value.toNumber()"
+  },
+  {
+    "op": "core/text-transform",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "gross_worldwide_amount",
+    "expression": "grel:value.toNumber()",
+    "onError": "keep-original",
+    "repeat": false,
+    "repeatCount": 10,
+    "description": "Text transform on cells in column gross_worldwide_amount using expression grel:value.toNumber()"
+  },
+  {
+    "op": "core/text-transform",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "gross_us_canada_amount",
+    "expression": "grel:value.toNumber()",
+    "onError": "keep-original",
+    "repeat": false,
+    "repeatCount": 10,
+    "description": "Text transform on cells in column gross_us_canada_amount using expression grel:value.toNumber()"
+  },
+  {
+    "op": "core/text-transform",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "imdb_rating",
+    "expression": "grel:value.toNumber()",
+    "onError": "keep-original",
+    "repeat": false,
+    "repeatCount": 10,
+    "description": "Text transform on cells in column imdb_rating using expression grel:value.toNumber()"
+  },
+  {
+    "op": "core/column-removal",
+    "columnName": "imdb_id",
+    "description": "Remove column imdb_id"
+  },
+  {
+    "op": "core/column-removal",
+    "columnName": "File",
+    "description": "Remove column File"
+  },
+  {
+    "op": "core/column-removal",
+    "columnName": "interests",
+    "description": "Remove column interests"
+  },
+  {
+    "op": "core/column-reorder",
+    "columnNames": [
+      "search_year",
+      "listing_rank",
+      "title",
+      "release_year",
+      "imdb_rating",
+      "imdb_votes",
+      "user_reviews_count",
+      "critic_reviews_count",
+      "genres"
+    ],
+    "description": "Reorder columns"
+  },
+  {
+    "op": "core/text-transform",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "imdb_rating",
+    "expression": "grel:if(isBlank(value), \"0\", value)",
+    "onError": "keep-original",
+    "repeat": false,
+    "repeatCount": 10,
+    "description": "Text transform on cells in column imdb_rating using expression grel:if(isBlank(value), \"0\", value)"
+  },
+  {
+    "op": "core/text-transform",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "imdb_rating",
+    "expression": "grel:value.toNumber()",
+    "onError": "keep-original",
+    "repeat": false,
+    "repeatCount": 10,
+    "description": "Text transform on cells in column imdb_rating using expression grel:value.toNumber()"
+  },
+  {
+    "op": "core/text-transform",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "imdb_votes",
+    "expression": "grel:value.toNumber()",
+    "onError": "keep-original",
+    "repeat": false,
+    "repeatCount": 10,
+    "description": "Text transform on cells in column imdb_votes using expression grel:value.toNumber()"
+  },
+  {
+    "op": "core/text-transform",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "critic_reviews_count",
+    "expression": "grel:value.toNumber()",
+    "onError": "keep-original",
+    "repeat": false,
+    "repeatCount": 10,
+    "description": "Text transform on cells in column critic_reviews_count using expression grel:value.toNumber()"
+  },
+  {
+    "op": "core/text-transform",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "user_reviews_count",
+    "expression": "grel:value.toNumber()",
+    "onError": "keep-original",
+    "repeat": false,
+    "repeatCount": 10,
+    "description": "Text transform on cells in column user_reviews_count using expression grel:value.toNumber()"
+  },
+  {
+    "op": "core/column-removal",
+    "columnName": "title",
+    "description": "Remove column title"
+  },
+  {
+    "op": "core/column-removal",
+    "columnName": "listing_rank",
+    "description": "Remove column listing_rank"
+  },
+  {
+    "op": "core/column-removal",
+    "columnName": "search_year",
+    "description": "Remove column search_year"
+  },
+  {
+    "op": "core/column-removal",
+    "columnName": "genres",
+    "description": "Remove column genres"
+  },
+  {
+    "op": "core/column-removal",
+    "columnName": "release_year",
+    "description": "Remove column release_year"
+  },
+  {
+    "op": "core/row-duplicate-removal",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "criteria": [
+      "imdb_rating",
+      "imdb_votes",
+      "user_reviews_count",
+      "critic_reviews_count"
+    ],
+    "description": "Remove duplicate rows"
+  },
+  {
+    "op": "core/column-removal",
+    "columnName": "imdb_votes",
+    "description": "Remove column imdb_votes"
+  }
+]
